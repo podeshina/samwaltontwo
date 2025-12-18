@@ -1,0 +1,155 @@
+html, body {
+  margin-left: 0;
+  height: 100vh;
+  min-width: 100%;
+}
+
+@media screen and (min-width: 576px) {
+  html, body {
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: cover;
+    background-attachment: fixed;
+    background-image: url("IMAGE/backgroundImage.png");
+  }
+}
+.cb-form-control {
+  border-left: 1px solid #909199 !important;
+}
+
+.cb-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.cc-card-title, .cc-center-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 2em;
+  width: 100%;
+  margin: auto;
+}
+
+.fdic-container {
+  background: rgb(230, 242, 246);
+  padding: 0;
+  margin: 0;
+  height: 40px;
+  z-index: 700;
+  position: relative;
+}
+.fdic-container .fdic-inner-container {
+  display: flex;
+  flex-direction: row;
+  max-width: 1200px;
+  height: 100%;
+  margin: auto;
+}
+.fdic-container .fdic-inner-container img {
+  width: 37px;
+  height: 15px;
+  margin: auto;
+  margin-right: 15px;
+}
+.fdic-container .fdic-inner-container p {
+  margin: auto auto auto 0;
+  font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 1.43;
+  letter-spacing: 0.01071em;
+  font-style: italic;
+  height: 17px;
+}
+
+#commerceGlobeLogo {
+  width: 300px;
+  margin-bottom: 8px;
+}
+
+#commerceConnectionsLogo {
+  width: 361px;
+}
+
+@media screen and (max-width: 400px) {
+  #commerceGlobeLogo {
+    width: 195px;
+  }
+  #commerceConnectionsLogo {
+    width: 300px;
+  }
+}
+.note {
+  width: 100%;
+  padding: 0 !important;
+  padding-top: 5px !important;
+  color: #000000;
+}
+
+.infoIcon {
+  margin-left: 6px;
+  color: #FFD006 !important;
+  vertical-align: bottom;
+  margin-bottom: 0;
+  fontSize: 21px;
+}
+
+.text {
+  color: rgba(0, 0, 0, 0.54);
+  padding-left: 5px;
+  display: inline;
+  margin-top: 10px;
+  vertical-align: top;
+}
+
+#loginInputs {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-left: 1em;
+  padding-right: 1em;
+}
+
+#loginForm {
+  margin: auto;
+  width: 75%;
+  min-width: 240px;
+}
+
+#submitButtonName {
+  margin-top: 5%;
+  margin-bottom: 5%;
+  width: 15em;
+  background-color: #4EA800;
+}
+
+#submitButtonName:hover {
+  color: #fff;
+  background-color: #5c9219;
+}
+
+#passwordReset {
+  text-align: center;
+}
+
+.input-warning {
+  border-left: 1px solid #f0ad4e !important;
+  border-right: 1px solid #f0ad4e !important;
+}
+
+#Password {
+  border: 1px solid #BBBBBB;
+}
+
+.pass-icon {
+  float: right;
+  margin-right: 0.8rem;
+  margin-top: -2.1rem;
+  position: relative;
+  z-index: 5;
+  cursor: pointer;
+}
